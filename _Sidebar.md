@@ -6,8 +6,9 @@
 
 # 기획
 * [Requirements](https://github.com/codestates/im38project12/wiki/Requirements)
-* [DB schema](https://github.com/codestates/im38project12/wiki/DB-schema)
-* [Prototype](https://github.com/codestates/im38project12/wiki/Prototype)
 * [Wireframe](https://github.com/codestates/im38project12/wiki/Wireframe)
-* [Final App View](https://github.com/codestates/im38project12/wiki/Final-App-View)
+* [Prototype](https://github.com/codestates/im38project12/wiki/Prototype)
+* [DB schema](https://github.com/codestates/im38project12/wiki/DB-schema)
 * [API](https://github.com/codestates/im38project12/wiki/API-Documents)
+* [Tech Stack](https://github.com/codestates/im38project12/wiki/Tech-Stack)
+* [Final App View](https://github.com/codestates/im38project12/wiki/Final-App-View)
