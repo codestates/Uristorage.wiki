@@ -3,7 +3,7 @@ Wireframe
 
 
 ###  Homepage
-![Uristorage_Homepage](https://user-images.githubusercontent.com/96017521/170271776-eeba3279-e7d0-4228-8576-8b0d5dee847b.jpg)
+![Uristorage_Homepage](https://user-images.githubusercontent.com/96017521/170271941-db5a09d4-f3a4-4ba9-8224-660f999fde6b.jpg)
 
 ### 네비게이션
 
