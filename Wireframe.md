@@ -3,26 +3,42 @@
 
 
 ###  Homepage
+네비게이션
 ![Uristorage_Homepage](https://user-images.githubusercontent.com/96017521/170271941-db5a09d4-f3a4-4ba9-8224-660f999fde6b.jpg)
 
-### 네비게이션
-
 ### 회원가입
+![Uristorage_Signup](https://user-images.githubusercontent.com/96017521/170410456-06939c8f-f0d9-43ad-8598-8a9d960b2efa.jpg)
 
 ### 로그인
+![Uristorage_Login](https://user-images.githubusercontent.com/96017521/170410479-0b9bec15-3580-48f2-84ff-44923f2357db.jpg)
+![Uristorage_Findidpass](https://user-images.githubusercontent.com/96017521/170410641-b13e5e21-ae07-4746-a112-a86311b5887f.jpg)
 
 ### 검색
+![Uristorage_Search](https://user-images.githubusercontent.com/96017521/170410492-4828f15c-8da0-4fa1-9871-912cb9c90079.jpg)
 
 ### Word
+![Uristorage_Words](https://user-images.githubusercontent.com/96017521/170410503-6f0a0a8a-07e8-4c7b-9545-02567b292683.jpg)
 
 ### 마이페이지
+![Uristorage_Mypage](https://user-images.githubusercontent.com/96017521/170410512-781a9244-d0ac-49b0-9a2f-e86ceabcfcab.jpg)
+필터
+![Uristorage_Mypage_person](https://user-images.githubusercontent.com/96017521/170411034-619130e6-a3a7-499f-b511-82e77c4f486c.jpg)
 
 ### 마이페이지-location
+![Uristorage_Mypage_location](https://user-images.githubusercontent.com/96017521/170410537-d8ea6967-15f4-45bb-88be-fc88e8bf22cc.jpg)
+detail
+![Uristorage_Mypage_location_Detail](https://user-images.githubusercontent.com/96017521/170410547-52a0febf-f770-47dc-9906-02986787e1fa.jpg)
 
 ### 마이페이지-date
+![Uristorage_Mypage_date](https://user-images.githubusercontent.com/96017521/170410557-79cf19dd-2446-4023-bd25-e9b12bb38444.jpg)
 
 ### 그룹 정보 변경
+![Uristorage_Mypage_GruopInfo](https://user-images.githubusercontent.com/96017521/170410803-42f5bdcf-66e2-4c6b-8ded-dd673b0b665a.jpg)
+내정보
+![Uristorage_Mypage_MyInfo](https://user-images.githubusercontent.com/96017521/170410815-f96ab6b3-7428-4e4d-90de-c3e834053c58.jpg)
 
 ### 그룹 추가
+![Uristorage_Mypage_GruopAdd](https://user-images.githubusercontent.com/96017521/170410628-beb03133-0d6e-4495-a701-9c60d8af7b85.jpg)
 
 ### CreateWord
+![Uristorage_CreateWord](https://user-images.githubusercontent.com/96017521/170410826-79f55def-d581-42d1-831e-e6b571342200.jpg)
