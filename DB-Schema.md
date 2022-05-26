@@ -1,3 +1,4 @@
 DB Schema
 
-<img width="754" alt="FinalProject_Schema_1" src="https://user-images.githubusercontent.com/91889890/170274914-430ffbe8-7fef-4020-8bef-416af471dc2a.png">
+<img width="1017" alt="UriStorage_Schema_1" src="https://user-images.githubusercontent.com/91889890/170417586-86e332b6-a5a4-4411-9a49-3eac18e66fd6.png">
+
