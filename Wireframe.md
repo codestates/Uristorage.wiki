@@ -7,11 +7,12 @@
 ![Uristorage_Homepage](https://user-images.githubusercontent.com/96017521/170271941-db5a09d4-f3a4-4ba9-8224-660f999fde6b.jpg)
 
 ### 회원가입
-![Uristorage_Signup](https://user-images.githubusercontent.com/96017521/170410456-06939c8f-f0d9-43ad-8598-8a9d960b2efa.jpg)
+![Uristorage_Signup](https://user-images.githubusercontent.com/96017521/170410641-b13e5e21-ae07-4746-a112-a86311b5887f.jpg)
 
 ### 로그인
 ![Uristorage_Login](https://user-images.githubusercontent.com/96017521/170410479-0b9bec15-3580-48f2-84ff-44923f2357db.jpg)
-![Uristorage_Findidpass](https://user-images.githubusercontent.com/96017521/170410641-b13e5e21-ae07-4746-a112-a86311b5887f.jpg)
+아이디, 패스워드 찾기
+![Uristorage_Findidpass](https://user-images.githubusercontent.com/96017521/170410456-06939c8f-f0d9-43ad-8598-8a9d960b2efa.jpg)
 
 ### 검색
 ![Uristorage_Search](https://user-images.githubusercontent.com/96017521/170410492-4828f15c-8da0-4fa1-9871-912cb9c90079.jpg)
