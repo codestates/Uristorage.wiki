@@ -42,4 +42,4 @@ detail
 ![Uristorage_Mypage_GruopAdd](https://user-images.githubusercontent.com/96017521/170410628-beb03133-0d6e-4495-a701-9c60d8af7b85.jpg)
 
 ### CreateWord
-![Uristorage_CreateWord](https://user-images.githubusercontent.com/96017521/170410826-79f55def-d581-42d1-831e-e6b571342200.jpg)
+![Uristorage_CreateWord](https://user-images.githubusercontent.com/96017521/170440480-93526202-34ac-4f82-b94d-e0a0f3bba5a9.jpg)
