@@ -20,7 +20,7 @@
 ![Uristorage_Words](https://user-images.githubusercontent.com/96017521/170410503-6f0a0a8a-07e8-4c7b-9545-02567b292683.jpg)
 
 ### 마이페이지
-![Uristorage_Mypage](https://user-images.githubusercontent.com/96017521/170410512-781a9244-d0ac-49b0-9a2f-e86ceabcfcab.jpg)
+![Uristorage_Mypage](https://user-images.githubusercontent.com/96017521/170440118-3844175b-f17b-4f6c-b899-f0380a46002f.jpg)
 필터
 ![Uristorage_Mypage_person](https://user-images.githubusercontent.com/96017521/170411034-619130e6-a3a7-499f-b511-82e77c4f486c.jpg)
 
