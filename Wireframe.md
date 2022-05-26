@@ -31,7 +31,7 @@ detail
 ![Uristorage_Mypage_location_Detail](https://user-images.githubusercontent.com/96017521/170410547-52a0febf-f770-47dc-9906-02986787e1fa.jpg)
 
 ### 마이페이지-date
-![Uristorage_Mypage_date](https://user-images.githubusercontent.com/96017521/170410557-79cf19dd-2446-4023-bd25-e9b12bb38444.jpg)
+![Uristorage_Mypage_date](https://user-images.githubusercontent.com/96017521/170441207-f5dec3df-68f0-472e-89c6-a4ca02caad66.jpg)
 
 ### 그룹 정보 변경
 ![Uristorage_Mypage_GruopInfo](https://user-images.githubusercontent.com/96017521/170410803-42f5bdcf-66e2-4c6b-8ded-dd673b0b665a.jpg)
