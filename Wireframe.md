@@ -1,8 +1,8 @@
-`### Wireframe Link`
+### Wireframe Link
 [Uristorage_WireFrame](https://miro.com/app/board/uXjVOyH8VMA=/)
 
 
-_###  Homepage_
+###  Homepage
 네비게이션
 ![Uristorage_Homepage](https://user-images.githubusercontent.com/96017521/170271941-db5a09d4-f3a4-4ba9-8224-660f999fde6b.jpg)
 
