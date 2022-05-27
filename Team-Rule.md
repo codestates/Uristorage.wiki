@@ -1,14 +1,17 @@
 # 공통 제공 사항
 ## 1. 커밋 메시지 규칙
-커밋 메시지는 제목과 본문으로 나누어 집니다. 한 줄만 작성해도 설명이 충분하다면 제목만으로도 괜찮습니다. 하지만 어떤 변경 사항이 있는지 맥락과 설명이 필요하다면 본문을 작성할 수 있습니다. 다음은 제목과 본문을 작성하는 규칙입니다.
+<ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(36, 41, 47); font-family: -apple-system, &quot;system-ui&quot;, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;">오전 Stand-Up 미팅에 작성한 Branch를 반드시 사용합니다.</li><li style="box-sizing: border-box; margin-top: 0.25em;">전면 수정, 버전 변경, 폴더 이동, 파일 이름 변경은 반드시 팀원과 협의합니다.</li><li style="box-sizing: border-box; margin-top: 0.25em;">Commit 메시지는 아래 규칙을 따르며, 별로의 내용은 점심 시간, 저녁 시간 이후 팀원과 공유합니다.</li></ul>
 
-1) 제목과 본문을 한 줄 띄워 분리해 주세요.
-2) 제목은 영문 기준 50자 이내로 적어주세요.
-3) 제목 첫글자를 대문자로 적어주세요.
-4) 제목 끝에 . 는 금지합니다.
-5) 제목은 명령어로 작성합니다.
-6) 본문은 50자마다 줄을 바꿔주세요.
-7) 본문은 어떻게 변경했는지 보다 무엇을 변경했는지, 왜 변경했는지 에 맞추어 작성하세요.
+Type | Description | Alert
+-- | -- | --
+수정 | [Client/Server] 수정: 설명 | -----
+추가 | [Client/Server] 추가: 설명 | -----
+삭제 | [Client/Server] 삭제: 설명 | -----
+단순화 | [Client/Server] 단순화: 설명 | -----
+전면 수정 | [Client/Server] 전면 수정: 설명 | 반드시 팀원과 상의
+버전 변경 | [Client/Server] 버전 변경: 설명 | 반드시 팀원과 상의
+이동 | [Client/Server] 이동: 설명 | 반드시 팀원과 상의
+이름 변경 | [Client/Server] 이름 변경: 설명 | 반드시 팀원과 상의
 
 ## 2. Lint 규칙
 semistandard 를 따릅니다.
