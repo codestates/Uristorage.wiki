@@ -1,6 +1,6 @@
 ## Project
 ***
-추후 업로드 예정
+<img width="963" alt="uristorage_home" src="https://user-images.githubusercontent.com/91889890/174235219-a6a1108c-f4ac-49bc-b184-8d75e62766c8.png">
 
 ## Logo
 ***
