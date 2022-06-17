@@ -6,7 +6,8 @@
 
 ## Logo
 ***
-![Uristorage_Logo](https://user-images.githubusercontent.com/96017521/174233754-dfcb30e8-0f7d-4481-aaba-4a50a9db9365.png)
+![Uristorage_Logo_downsizing](https://user-images.githubusercontent.com/96017521/174239668-02fb246f-fb07-42e9-906e-08ccd82fb144.png)
+
 
 ## About
 * 특정한 단어에 의미를 부여하여 단어를 등록하고 수정 및 삭제할 수 있습니다.
