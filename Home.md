@@ -4,7 +4,7 @@
 
 ## Logo
 ***
-<img width="513" alt="Uristorage_Logo_2" src="https://user-images.githubusercontent.com/91889890/174233493-78936368-b551-4ead-a114-168ad18af576.png">
+![Uristorage_Logo](https://user-images.githubusercontent.com/96017521/174233754-dfcb30e8-0f7d-4481-aaba-4a50a9db9365.png)
 
 ## About
 ***
