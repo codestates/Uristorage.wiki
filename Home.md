@@ -2,8 +2,7 @@
 ***
 <img width="963" alt="uristorage_home" src="https://user-images.githubusercontent.com/91889890/174235219-a6a1108c-f4ac-49bc-b184-8d75e62766c8.png">
 
-***
-### 나의 스토리를 단어로 표현하여 저장하고 공유하는 우리들의 사전, UriStorage(우리 스토리지)
+*** 나의 스토리를 단어로 표현하여 저장하고 공유하는 우리들의 사전, UriStorage(우리 스토리지)
 
 ## Logo
 ***
