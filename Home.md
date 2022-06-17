@@ -4,7 +4,7 @@
 ### 나의 스토리를 단어로 표현하여 저장하고 공유하는 우리들의 사전, UriStorage(우리 스토리지)
 
 ## Logo
-![Uristorage_Logo_downsizing](https://user-images.githubusercontent.com/96017521/174240108-20197e3f-c321-4c36-a627-5d190f5b0304.png)
+![Uristorage_Logo_downsizing](https://user-images.githubusercontent.com/96017521/174240197-72b8603c-e557-40be-9a47-5942ced4a75c.png)
 
 
 ## About
