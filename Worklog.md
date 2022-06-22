@@ -20,15 +20,17 @@
 <details>
     <summary>권순규</summary>
 
-* position : Frontend→Backend
-* stack : Javascript, HTML/CSS, React, node.js
+* position : Frontend
+* stack : Javascript, HTML, CSS,  React, Redux, Axios
 * Contributions
   + Basic
     + 아이디어 기획
     + Wireframe/Prototype 작성
   + Front
-    + 마이페이지 구현
-    + 컴포넌트 제작
+    + 마이페이지 구현(단어 생성, 단어 그리드, 프로필, 단어 세부 페이지 등)
+    + 캘린더 구현(날짜 등록, 날짜 표기)
+    + 필터 구현
+    + CSS 및 반응형 웹 페이지 구현
 
 </details>
 
